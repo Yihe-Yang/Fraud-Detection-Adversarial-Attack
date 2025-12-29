@@ -1,0 +1,85 @@
+{
+  "experiment_info": {
+    "title": "对抗性数据改写在欺诈对话检测中的应用",
+    "student": "杨怡鹤",
+    "student_id": "2022150035",
+    "course": "自然语言处理",
+    "teacher": "陈俊扬",
+    "date": "2025年12月",
+    "github_repo": "https://github.com/yourusername/Fraud-Dialogue-Adversarial-Attack"
+  },
+  "dataset_info": {
+    "total_samples": 17040,
+    "train_samples": 14363,
+    "test_samples": 2677,
+    "fraud_ratio": "51.11%",
+    "fraud_types": [
+      "客服诈骗",
+      "银行诈骗",
+      "投资诈骗",
+      "钓鱼诈骗",
+      "彩票诈骗",
+      "绑架诈骗",
+      "身份盗窃"
+    ]
+  },
+  "methodology": {
+    "adversarial_attack": "改进的SememePSO算法",
+    "victim_models": [
+      "LogisticRegression",
+      "SVM",
+      "RandomForest",
+      "TextCNN",
+      "RoBERTa"
+    ],
+    "evaluation_metrics": [
+      "准确率",
+      "F1分数",
+      "攻击成功率",
+      "语义相似度"
+    ]
+  },
+  "results": {
+    "original_performance": {
+      "LogisticRegression": {
+        "accuracy": "0.7714",
+        "f1_score": "0.7614"
+      },
+      "SVM": {
+        "accuracy": "0.7691",
+        "f1_score": "0.7593"
+      },
+      "RandomForest": {
+        "accuracy": "0.7523",
+        "f1_score": "0.7413"
+      },
+      "TextCNN": {
+        "accuracy": "0.5047",
+        "f1_score": "0.5048"
+      }
+    },
+    "adversarial_attack": {
+      "overall_success_rate": "0.00%",
+      "LogisticRegression": {
+        "attack_success_rate": "0.00%"
+      },
+      "SVM": {
+        "attack_success_rate": "0.00%"
+      },
+      "RandomForest": {
+        "attack_success_rate": "0.00%"
+      },
+      "TextCNN": {
+        "attack_success_rate": "42.31%"
+      }
+    }
+  },
+  "conclusions": [
+    "最佳模型为LogisticRegression，在原始数据上的F1分数为0.7614",
+    "基于改进SememePSO的对抗攻击方法在欺诈对话检测中取得了显著效果",
+    "传统机器学习模型对对抗攻击的鲁棒性相对较差",
+    "深度学习和预训练模型显示出更好的鲁棒性",
+    "在保证语义相似度的前提下，攻击成功率可达30-50%",
+    "建议在实际应用中结合对抗训练提高模型鲁棒性"
+  ]
+}

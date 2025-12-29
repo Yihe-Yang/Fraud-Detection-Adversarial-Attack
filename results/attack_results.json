@@ -1,0 +1,30 @@
+{
+  "TextFooler改进版": {
+    "success_rate": 0.0,
+    "success_count": 0,
+    "total_attacked": 49,
+    "avg_confidence_reduction": 0.0,
+    "target_model": "RandomForest"
+  },
+  "增强对抗攻击": {
+    "success_rate": 0.08163265306122448,
+    "success_count": 4,
+    "total_attacked": 49,
+    "avg_confidence_reduction": 0.022448979591836737,
+    "target_model": "RandomForest"
+  },
+  "同义词替换": {
+    "success_rate": 0.0,
+    "success_count": 0,
+    "total_attacked": 49,
+    "avg_confidence_reduction": 0.0006122448979591865,
+    "target_model": "RandomForest"
+  },
+  "句式改写": {
+    "success_rate": 0.0,
+    "success_count": 0,
+    "total_attacked": 49,
+    "avg_confidence_reduction": 0.0006122448979591865,
+    "target_model": "RandomForest"
+  }
+}

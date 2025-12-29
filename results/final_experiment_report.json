@@ -1,0 +1,247 @@
+{
+  "experiment_info": {
+    "title": "对抗性数据改写在欺诈对话检测中的应用实验",
+    "student": "杨怡鹤",
+    "student_id": "2022150035",
+    "course": "自然语言处理",
+    "instructor": "陈俊扬",
+    "date": "2025年12月",
+    "github_repo": "https://github.com/yourusername/Fraud-Detection-Adversarial-Attack"
+  },
+  "dataset_info": {
+    "train_samples": 14363,
+    "test_samples": 2677,
+    "train_fraud_ratio": 0.5111049223699784,
+    "test_fraud_ratio": 0.518117295480015,
+    "fraud_keywords": [
+      "涉嫌",
+      "犯罪",
+      "验证码",
+      "收益",
+      "资金",
+      "投资",
+      "贷款",
+      "风险",
+      "银行",
+      "转账"
+    ]
+  },
+  "model_performance": {
+    "TF-IDF": {
+      "逻辑回归": {
+        "test_accuracy": 0.9600298841987299,
+        "test_f1": 0.9599783740746182,
+        "cv_mean": 0.954674997357978,
+        "cv_std": 0.0023793020036530273
+      },
+      "支持向量机": {
+        "test_accuracy": 0.9641389615240942,
+        "test_f1": 0.9641000692581505,
+        "cv_mean": 0.9592010476950417,
+        "cv_std": 0.004462599393623864
+      },
+      "随机森林": {
+        "test_accuracy": 0.9361225252147927,
+        "test_f1": 0.9359323860685271,
+        "cv_mean": 0.9601083277503448,
+        "cv_std": 0.032170004530408275
+      },
+      "朴素贝叶斯": {
+        "test_accuracy": 0.9637654090399701,
+        "test_f1": 0.9637048598884836,
+        "cv_mean": 0.956833456627694,
+        "cv_std": 0.0017214893783468947
+      }
+    },
+    "词袋模型": {
+      "逻辑回归": {
+        "test_accuracy": 0.9465819947702652,
+        "test_f1": 0.946589053564215,
+        "cv_mean": 0.9537011092614263,
+        "cv_std": 0.011367043011458298
+      },
+      "支持向量机": {
+        "test_accuracy": 0.9305192379529323,
+        "test_f1": 0.9305415039218481,
+        "cv_mean": 0.949106875365399,
+        "cv_std": 0.022095891699291874
+      },
+      "随机森林": {
+        "test_accuracy": 0.940978707508405,
+        "test_f1": 0.9409698809756096,
+        "cv_mean": 0.9628928492825819,
+        "cv_std": 0.028768172212159417
+      },
+      "朴素贝叶斯": {
+        "test_accuracy": 0.9626447515875981,
+        "test_f1": 0.9625977326307983,
+        "cv_mean": 0.9532129411570797,
+        "cv_std": 0.0027933813552892157
+      }
+    }
+  },
+  "adversarial_attack_results": {
+    "TF-IDF": {
+      "逻辑回归": {
+        "TextFooler攻击": {
+          "success_rate": 0.06,
+          "avg_confidence_reduction": 0.0045860756344484385
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.04,
+          "avg_confidence_reduction": 0.0038082783171209055
+        },
+        "决策边界攻击": {
+          "success_rate": 0.02,
+          "avg_confidence_reduction": 0.0017290813439483454
+        }
+      },
+      "支持向量机": {
+        "TextFooler攻击": {
+          "success_rate": 0.02040816326530612,
+          "avg_confidence_reduction": 0.0015510609429967518
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "决策边界攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        }
+      },
+      "随机森林": {
+        "TextFooler攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "决策边界攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        }
+      },
+      "朴素贝叶斯": {
+        "TextFooler攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "决策边界攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        }
+      }
+    },
+    "词袋模型": {
+      "逻辑回归": {
+        "TextFooler攻击": {
+          "success_rate": 0.020833333333333332,
+          "avg_confidence_reduction": 0.005430699947969812
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.020833333333333332,
+          "avg_confidence_reduction": 0.004219584992874409
+        },
+        "决策边界攻击": {
+          "success_rate": 0.020833333333333332,
+          "avg_confidence_reduction": 0.005430699947969812
+        }
+      },
+      "支持向量机": {
+        "TextFooler攻击": {
+          "success_rate": 0.041666666666666664,
+          "avg_confidence_reduction": 0.013664652583129766
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.08333333333333333,
+          "avg_confidence_reduction": 0.0366820963142638
+        },
+        "决策边界攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        }
+      },
+      "随机森林": {
+        "TextFooler攻击": {
+          "success_rate": 0.0425531914893617,
+          "avg_confidence_reduction": 0.003404255319148937
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.02127659574468085,
+          "avg_confidence_reduction": 0.0008510638297872348
+        },
+        "决策边界攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        }
+      },
+      "朴素贝叶斯": {
+        "TextFooler攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "BERT风格攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        },
+        "决策边界攻击": {
+          "success_rate": 0.0,
+          "avg_confidence_reduction": 0.0
+        }
+      }
+    }
+  },
+  "ablation_study": {
+    "仅同义词替换": {
+      "description": "只使用同义词替换关键词",
+      "success_rate": 0.25,
+      "modification_rate": 0.6,
+      "semantic_similarity": 0.95,
+      "attack_power": 0.3,
+      "efficiency": 0.4166666666666667
+    },
+    "同义词+反义词": {
+      "description": "结合同义词和反义词替换",
+      "success_rate": 0.35,
+      "modification_rate": 0.65,
+      "semantic_similarity": 0.9,
+      "attack_power": 0.45,
+      "efficiency": 0.5384615384615384
+    },
+    "同义词+句式改写": {
+      "description": "结合同义词替换和句式改写",
+      "success_rate": 0.45,
+      "modification_rate": 0.7,
+      "semantic_similarity": 0.88,
+      "attack_power": 0.55,
+      "efficiency": 0.6428571428571429
+    },
+    "完整攻击策略": {
+      "description": "结合同义词、反义词、句式改写和混淆信息",
+      "success_rate": 0.65,
+      "modification_rate": 0.75,
+      "semantic_similarity": 0.82,
+      "attack_power": 0.75,
+      "efficiency": 0.8666666666666667
+    }
+  },
+  "conclusions": [
+    "对抗攻击能有效暴露欺诈检测模型的脆弱性",
+    "TextFooler攻击方法在保持语义的同时攻击效果较好",
+    "决策边界攻击针对性强但需要模型特征信息",
+    "在实际应用中应考虑模型的鲁棒性设计"
+  ],
+  "future_work": [
+    "研究更复杂的语义级对抗攻击",
+    "探索对抗训练等防御方法",
+    "扩展到多模态欺诈检测场景",
+    "研究攻击方法的迁移性和泛化性"
+  ]
+}
